@@ -1,0 +1,24 @@
+#BlueJ class context
+comment0.target=BasketballPlayer
+comment0.text=\r\n\ Abstract\ superclass\ holding\ what\ all\ players\ share.\r\n\ Comparable\ lets\ Arrays.sort()\ order\ players\ by\ age.\r\n
+comment1.params=name\ age\ height
+comment1.target=BasketballPlayer(java.lang.String,\ int,\ double)
+comment10.params=other
+comment10.target=int\ compareTo(BasketballPlayer)
+comment2.params=
+comment2.target=java.lang.String\ getName()
+comment3.params=
+comment3.target=int\ getAge()
+comment4.params=
+comment4.target=double\ getHeight()
+comment5.params=name
+comment5.target=void\ setName(java.lang.String)
+comment6.params=age
+comment6.target=void\ setAge(int)
+comment7.params=height
+comment7.target=void\ setHeight(double)
+comment8.params=
+comment8.target=void\ playStyle()
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=11

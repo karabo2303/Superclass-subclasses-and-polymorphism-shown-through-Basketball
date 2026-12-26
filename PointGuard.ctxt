@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=PointGuard
+comment0.text=Subclass\ for\ a\ point\ guard,\ who\ is\ measured\ by\ assists.\ *
+comment1.params=name\ age\ height\ assistsPerGame
+comment1.target=PointGuard(java.lang.String,\ int,\ double,\ double)
+comment2.params=
+comment2.target=double\ getAssistsPerGame()
+comment3.params=assistsPerGame
+comment3.target=void\ setAssistsPerGame(double)
+comment4.params=
+comment4.target=void\ playStyle()
+comment5.params=
+comment5.target=java.lang.String\ toString()
+numComments=6
